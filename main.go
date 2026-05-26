@@ -30,6 +30,7 @@ type Rectangle struct {
 	Height float64
 }
 
+// sub1
 type Shape interface {
 	Area() float64
 	Perimeter() float64
@@ -41,21 +42,25 @@ type Person interface {
 	getName() string
 }
 
+// sub3
 type Account interface {
 	Deposit(amount float64)
 	Withdraw(amount float64)
 }
 
+// sub4
 type Analyzer interface {
 	CountWords() int
 	CountSentences() int
 	CountVowels() int
 }
 
+// sub4
 func (t TextAnalyzer) CountWords() int {
 	return strings.Count(t.Text, " ") + 1
 }
 
+// sub4
 func (t TextAnalyzer) CountSentences() int {
 	summ := 0
 	for _, v := range ".!?" {
@@ -63,6 +68,8 @@ func (t TextAnalyzer) CountSentences() int {
 	}
 	return summ
 }
+
+// sub4
 func (t TextAnalyzer) CountVowels() int {
 	summ := 0
 	for _, v := range "aeiouy" {
@@ -71,6 +78,7 @@ func (t TextAnalyzer) CountVowels() int {
 	return summ
 }
 
+// sub3
 func (b *BankAccount) Deposit(amount float64) {
 	if amount <= 0 {
 		fmt.Println("Сумма должна быть выше 0")
@@ -80,6 +88,7 @@ func (b *BankAccount) Deposit(amount float64) {
 
 }
 
+// sub3
 func (b *BankAccount) Withdraw(amount float64) {
 	if amount >= b.Balance {
 		fmt.Println("Нет столько денег")
@@ -88,10 +97,12 @@ func (b *BankAccount) Withdraw(amount float64) {
 	}
 }
 
+// sub2
 func (g Student) getName() string {
 	return g.Name
 }
 
+// sub2
 func (g Student) Average() float64 {
 	summ := 0
 	for _, v := range g.Grades {
@@ -101,10 +112,12 @@ func (g Student) Average() float64 {
 	return float64(summ) / float64(len(g.Grades))
 }
 
+// sub1
 func (r Rectangle) Area() float64 {
-	return 2 * (r.Height * r.Width)
+	return (r.Height * r.Width)
 }
 
+// sub1
 func (r Rectangle) Perimeter() float64 {
 	return 2 * (r.Height * r.Width)
 }
