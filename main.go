@@ -119,7 +119,7 @@ func (r Rectangle) Area() float64 {
 
 // sub1
 func (r Rectangle) Perimeter() float64 {
-	return 2 * (r.Height * r.Width)
+	return 2 * (r.Height + r.Width)
 }
 
 func main() {
