@@ -5,6 +5,7 @@ import (
 	"strings"
 )
 
+
 //sub 4
 
 type TextAnalyzer struct {
